@@ -1,5 +1,7 @@
 # Overlay Pivot
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869281.svg)](https://doi.org/10.5281/zenodo.24869281)
+
 QGIS pivot tables with polygon-overlap grouping and a checkable assignment record for every input feature.
 
 ![Largest-overlap pivot and assignment records](docs/screenshots/01_largest_area.png)
@@ -55,6 +57,7 @@ GNU GPL version 2 or, at your option, any later version (`GPL-2.0-or-later`). Se
 
 ## Cite
 
-Use [CITATION.cff](CITATION.cff) to cite Overlay Pivot 0.1.2.
+Use [CITATION.cff](CITATION.cff) to cite Overlay Pivot.
 
-DOI: to be added
+- DOI, all versions: [10.5281/zenodo.24869281](https://doi.org/10.5281/zenodo.24869281)
+- DOI, version 0.1.2: [10.5281/zenodo.24869282](https://doi.org/10.5281/zenodo.24869282)

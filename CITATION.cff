@@ -6,6 +6,7 @@ type: software
 authors:
   - family-names: Moon
     given-names: Junpin
+doi: 10.5281/zenodo.24869281
 license: GPL-2.0-or-later
 repository-code: https://github.com/JUNPINMOON/overlay-pivot
 abstract: >-
