@@ -51,7 +51,7 @@ for name, lines in BASELINE["copyright_lines"].items():
 config = configparser.ConfigParser(interpolation=None)
 config.read(SOURCE / "metadata.txt", encoding="utf-8")
 meta = config["general"]
-assert meta["name"] == "Overlay Pivot" and meta["version"] == "0.1.2"
+assert meta["name"] == "Overlay Pivot" and meta["version"] == "0.1.3"
 assert meta.getboolean("experimental") and meta.getboolean("supportsQt6")
 assert meta["homepage"] == meta["repository"] == "https://github.com/JUNPINMOON/overlay-pivot"
 assert meta["tracker"] == meta["homepage"] + "/issues"
@@ -68,7 +68,7 @@ LOG.append("PASS isolated resource paths/MIME types; plugin-local translation ca
 
 dist = Path(os.environ.get("OVERLAY_PIVOT_DIST", str(ROOT.parent / "dist"))).resolve()
 dist.mkdir(exist_ok=True)
-target = dist / "overlay_pivot-0.1.2.zip"
+target = dist / "overlay_pivot-0.1.3.zip"
 allowed = {".py", ".ui", ".png", ".qm", ".ts", ".qrc", ".txt", ".md"}
 files = [p for p in sorted(SOURCE.rglob("*")) if p.is_file()
          and not any(x in p.relative_to(SOURCE).parts for x in ("tests", "graphify-out", "__pycache__", ".codex"))

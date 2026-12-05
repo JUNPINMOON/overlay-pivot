@@ -1,6 +1,10 @@
 <!-- Copyright (C) 2026 Junpin Moon; SPDX-License-Identifier: GPL-2.0-or-later -->
 # Changelog
 
+## 0.1.3 — 2026-12-06
+
+- Add a contact email to the plugin metadata for the QGIS plugin repository. No code or behaviour changes.
+
 ## 0.1.2 — 2026-12-06
 
 - Fit the dialog to 1280x800 with scrollable settings and a pivot/records splitter.

@@ -11,7 +11,7 @@ about=
 
  Migrato alla versione QGIS3 da Faunalia per Arpa Piemonte per il programma ERIKUS in collaborazione con Regione Piemonte e Dipartimento della Protezione Civile - Funzione Censimento Danni
 
-version=0.1.2
+version=0.1.3
 qgisMinimumVersion=3.44
 qgisMaximumVersion=4.99
 
@@ -32,9 +32,10 @@ supportsQt6=True
 
 # Author contact information
 author=Junpin Moon (fork maintainer); Rajmund Szostok (original author); Borys Jurgiel and Faunalia (QGIS 3 migration); Henrik Spångmyr (English translation, upstream maintainer); upstream contributors.
-email=
+email=junpinmoon2@gmail.com
 
 changelog=
+    0.1.3    2026-12-06: Add a contact email for the QGIS plugin repository. No code changes.
     0.1.2    2026-12-06: Fit the dialog to 1280x800; plain-language labels; distinct empty/missing labels. Logic unchanged.
     0.1.1    2026-12-06: Isolate Qt resources and drag MIME types from Group Stats; verify coexistence.
     0.1.0    2026-12-05: Independent fork. Spatial pivot dimension, one-record-per-feature reconciliation, raw numeric UTF-8 CSV with decimal/delimiter controls.
