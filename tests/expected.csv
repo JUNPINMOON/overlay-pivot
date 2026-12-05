@@ -1,0 +1,12 @@
+case,largest,highest,lowest,centroid,largest_zone,highest_zone,lowest_zone,centroid_zone,largest_area,candidates,reason
+overlap,assigned,assigned,assigned,assigned,B,B,A,B,10,2,A covers 8 square units and B 10; B has value 5 versus A 1; centroid x=7 is on A boundary and strictly inside B
+touch,no_overlap,no_overlap,no_overlap,no_overlap,,,,,0,0,Only edge x=10 touches B; A ends at x=7 so neither zone has positive area overlap
+concave,assigned,assigned,assigned,centroid_outside,C,C,C,,52,1,U shape area 52 and centroid lies in its open notch
+tie,tie,tie,tie,tie,,,,,4,2,Two identical zones have equal area and value; never choose by feature order
+null_value,assigned,no_overlap,no_overlap,assigned,N,,,N,4,1,NULL ranking has no eligible candidate but area and centroid assign NULL grouping value
+invalid,invalid_geometry,invalid_geometry,invalid_geometry,invalid_geometry,,,,,0,0,Self crossing bow tie is not repaired
+duplicate_a,assigned,assigned,assigned,assigned,A,A,A,A,1,1,Business id dup appears twice but each provider fid counts once
+duplicate_b,assigned,assigned,assigned,assigned,A,A,A,A,1,1,Second occurrence of business id dup remains a separate input feature
+outside,no_overlap,no_overlap,no_overlap,no_overlap,,,,,0,0,Outside all zone envelopes
+null_id,assigned,assigned,assigned,assigned,A,A,A,A,1,1,NULL business id is reported without discarding this feature
+empty_value,assigned,assigned,assigned,assigned,E,E,E,E,4,1,Empty grouping text and zero rank remain distinct from NULL

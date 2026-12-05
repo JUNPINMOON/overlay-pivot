@@ -1,0 +1,26 @@
+{
+  "title": "Overlay Pivot: QGIS pivot tables with polygon-overlap assignment records",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Moon, Junpin"
+    }
+  ],
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "qgis",
+    "gis",
+    "spatial analysis",
+    "flood exposure",
+    "pivot table"
+  ],
+  "description": "Overlay Pivot is an independent fork of Group Stats for QGIS. It adds polygon-overlap grouping, per-feature assignment records, reconciled totals, and locale-safe CSV export.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/HenrikSpa/GroupStats",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "version": "0.1.2"
+}

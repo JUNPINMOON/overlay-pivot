@@ -1,0 +1,59 @@
+# Modified by Junpin Moon, 2026-12, independent Overlay Pivot fork metadata.
+[general]
+name=Overlay Pivot
+description=Pivot tables with polygon overlap grouping, assignment records and reconciled totals
+
+about=
+ Overlay Pivot is an independently maintained fork of Group Stats, not an official release or endorsed by its authors.
+ Group each input polygon once using largest overlap, highest/lowest numeric value or true centroid; review assignment records and export UTF-8 numeric CSV.
+ Original pivot tables, statistics, sorting, filtering and map selection remain available.
+ Migrated to QGIS 3 version by Faunalia. Sponsored by Arpa Piemonte for ERIKUS program in collaboration with Regione Piemonte e Dipartimento della Protezione Civile - Funzione Censimento Danni
+
+ Migrato alla versione QGIS3 da Faunalia per Arpa Piemonte per il programma ERIKUS in collaborazione con Regione Piemonte e Dipartimento della Protezione Civile - Funzione Censimento Danni
+
+version=0.1.2
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+
+# tags are comma separated with spaces allowed
+tags=stats,analysis,pivot table,overlay,reconciliation
+category=Vector
+
+homepage=https://github.com/JUNPINMOON/overlay-pivot
+tracker=https://github.com/JUNPINMOON/overlay-pivot/issues
+repository=https://github.com/JUNPINMOON/overlay-pivot
+license=GPLv2 or later
+
+icon=icon.png
+
+experimental=True
+deprecated=False
+supportsQt6=True
+
+# Author contact information
+author=Junpin Moon (fork maintainer); Rajmund Szostok (original author); Borys Jurgiel and Faunalia (QGIS 3 migration); Henrik Spångmyr (English translation, upstream maintainer); upstream contributors.
+email=
+
+changelog=
+    0.1.2    2026-12-06: Fit the dialog to 1280x800; plain-language labels; distinct empty/missing labels. Logic unchanged.
+    0.1.1    2026-12-06: Isolate Qt resources and drag MIME types from Group Stats; verify coexistence.
+    0.1.0    2026-12-05: Independent fork. Spatial pivot dimension, one-record-per-feature reconciliation, raw numeric UTF-8 CSV with decimal/delimiter controls.
+    3.0.1    Fix for the QT6 support (by freeshrugsxd).
+    3.0.0    Support for QT6 (and for QT5). Patch by freeshrugsxd.
+    2.2.7    Fixes bug when "Show selected on map" isn't working (fixes #13) (patch by TurboGraphxBeige).
+             Fixes bug where reported calculation progress exceeded 100 percent.
+             Fixes sorting bug for fields with mixed strings and floats (fixes #12).
+             Adjusted sort to put None, '' and NaN-values last..
+    2.2.6    Added support for virtual fields (fixes #10)
+    2.2.5    New feature "Copy cell content", patch by TurboGraphxBeige.
+    2.2.4    Added more tooltips. Patch by Sylvain POULAIN.
+    2.2.3    Fixes bug where selectAll gave python error.
+    2.2.2    Plugin ownership transferred to HenrikSpa
+    2.2.1    Adds support for all numeric fields where QgsField.isNumeric() is True. Patch by HenrikSpa.
+    2.2.0    Code translated into English, tests added. Great work by HenrikSpa.
+    2.1.5    Fix non working memory layers (issue #5)
+    2.1.4    Fix Qlonglong/Integer64 regarded as text (issue #4)
+    2.1.3    Fix non working median calculation
+    2.1.2    Add Frech tranlation. Patch by Sylvain POULAIN.
+    2.1.1    Minor fixes
+    2.1.0    Migrate to QGIS 3

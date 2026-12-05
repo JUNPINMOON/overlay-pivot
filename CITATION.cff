@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this file."
+title: Overlay Pivot
+version: 0.1.2
+type: software
+authors:
+  - family-names: Moon
+    given-names: Junpin
+license: GPL-2.0-or-later
+repository-code: https://github.com/JUNPINMOON/overlay-pivot
+abstract: >-
+  QGIS pivot tables with polygon-overlap assignment records.
+  Independent fork of Group Stats: Rajmund Szostok (original author),
+  Borys Jurgiel and Faunalia (QGIS 3 migration), and Henrik Spångmyr
+  (English translation and upstream maintainer). See NOTICE.md.
