@@ -3,7 +3,6 @@
 
 import csv
 import os
-import pickle
 import sys
 import traceback
 import math
@@ -638,7 +637,6 @@ class ModelList(QAbstractListModel):
         stream = QDataStream(data, QIODevice.OpenModeFlag.WriteOnly)
         for index in indexy:
             row = index.row()
-            stringg = pickle.dumps(self._data[row][2])
             #stream << self.data[rows][0][0] << self.data[row][1][0]    #----------------------------- ???????[0]correct
             # Datatypes below happen to be strings or already bytes! (b'geometry', b'calculations' or b'attributeTxt' - maybe reused?)
 

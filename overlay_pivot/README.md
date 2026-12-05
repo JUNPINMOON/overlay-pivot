@@ -1,5 +1,5 @@
 <!-- Copyright (C) 2026 Junpin Moon; SPDX-License-Identifier: GPL-2.0-or-later -->
-# Overlay Pivot 0.1.3
+# Overlay Pivot 0.1.4
 
 Group Stats pivot tables, plus grouping by an overlapping polygon layer in the
 same window: each feature counted once, with its assignment reason recorded and
@@ -10,7 +10,7 @@ Group Stats release. See NOTICE.md and LICENSE.
 ## Quick start — five steps
 
 1. In QGIS, choose Plugins → Manage and Install Plugins → Install from ZIP and
-   select `overlay_pivot-0.1.3.zip`. This build does not install itself.
+   select `overlay_pivot-0.1.4.zip`. This build does not install itself.
 2. Load the `buildings` and `zones` layers from the accompanying
    `examples/overlay_cases.gpkg` (EPSG:27700), then open Vector → Overlay Pivot.
 3. Choose `buildings` as input; in the spatial dock choose `zones`, `group_name`,

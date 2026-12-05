@@ -138,6 +138,8 @@ def assign(source, zones, group_field, rule, analysis_crs, rank_field=None,
                    invalid_zone_ids=[fid for fid, _ in invalid],
                    assigned_null_values=sum(r["status"] == "assigned" and r["zone_value"] is None for r in records),
                    analysis_crs=analysis_crs.authid() or analysis_crs.toWkt())
-    assert summary["input"] == sum(totals.values())
-    assert len({r["feature_id"] for r in records}) == len(records)
+    if summary["input"] != sum(totals.values()):
+        raise RuntimeError("Reconciliation failed: status totals do not add up to the input count.")
+    if len({r["feature_id"] for r in records}) != len(records):
+        raise RuntimeError("Reconciliation failed: duplicate internal feature records.")
     return records, summary

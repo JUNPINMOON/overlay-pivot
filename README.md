@@ -18,7 +18,7 @@ The original pivot tables, statistics, filtering, sorting, and map selection rem
 
 Use QGIS 3.44 or later; runtime verification for this release covers QGIS 3.44.10. QGIS 4 has not yet been runtime verified.
 
-Download `overlay_pivot-0.1.3.zip` from [Releases](https://github.com/JUNPINMOON/overlay-pivot/releases). In QGIS, choose **Plugins → Manage and Install Plugins → Install from ZIP**, select the ZIP, and enable Overlay Pivot. No separate Python packages are required. To build the ZIP yourself, see `tests/README.md`.
+Download `overlay_pivot-0.1.4.zip` from [Releases](https://github.com/JUNPINMOON/overlay-pivot/releases). In QGIS, choose **Plugins → Manage and Install Plugins → Install from ZIP**, select the ZIP, and enable Overlay Pivot. No separate Python packages are required. To build the ZIP yourself, see `tests/README.md`.
 
 ## Quick start
 

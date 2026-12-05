@@ -1,6 +1,12 @@
 <!-- Copyright (C) 2026 Junpin Moon; SPDX-License-Identifier: GPL-2.0-or-later -->
 # Changelog
 
+## 0.1.4 — 2026-12-06
+
+- Remove an unused pickle call left in the upstream drag-and-drop code.
+- Replace two internal asserts with explicit checks that stay active in optimised Python.
+- Drop the deprecated supportsQt6 metadata flag; QGIS 4 range stays qgisMaximumVersion=4.99.
+
 ## 0.1.3 — 2026-12-06
 
 - Add a contact email to the plugin metadata for the QGIS plugin repository. No code or behaviour changes.
